@@ -1,0 +1,23 @@
+# FreePascal / Lazarus
+*.o
+*.ppu
+*.a
+*.so
+*.dll
+*.exe
+*.compiled
+*.or
+*.rst
+
+# Binaries
+rekencore_test
+
+# Editor files
+*.bak
+*.tmp
+*.swp
+*.~*
+
+# OS
+.DS_Store
+
